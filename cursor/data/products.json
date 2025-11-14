@@ -1,0 +1,202 @@
+[
+    {
+        "product_id":  "P0001",
+        "name":  "Wireless Earbuds",
+        "category":  "Electronics",
+        "price":  20.61,
+        "stock":  25,
+        "created_at":  "2025-10-20T14:05:19"
+    },
+    {
+        "product_id":  "P0002",
+        "name":  "Smartphone Stand",
+        "category":  "Electronics",
+        "price":  299.55,
+        "stock":  32,
+        "created_at":  "2024-11-14T14:05:19"
+    },
+    {
+        "product_id":  "P0003",
+        "name":  "4K Monitor",
+        "category":  "Electronics",
+        "price":  419.1,
+        "stock":  129,
+        "created_at":  "2025-06-17T14:05:19"
+    },
+    {
+        "product_id":  "P0004",
+        "name":  "Espresso Maker",
+        "category":  "Home",
+        "price":  283.22,
+        "stock":  35,
+        "created_at":  "2025-06-18T14:05:19"
+    },
+    {
+        "product_id":  "P0005",
+        "name":  "Air Fryer",
+        "category":  "Home",
+        "price":  76.72,
+        "stock":  123,
+        "created_at":  "2025-01-02T14:05:19"
+    },
+    {
+        "product_id":  "P0006",
+        "name":  "Robot Vacuum",
+        "category":  "Home",
+        "price":  246.58,
+        "stock":  115,
+        "created_at":  "2025-07-19T14:05:19"
+    },
+    {
+        "product_id":  "P0007",
+        "name":  "Scented Candle Set",
+        "category":  "Beauty",
+        "price":  409.66,
+        "stock":  157,
+        "created_at":  "2025-01-24T14:05:19"
+    },
+    {
+        "product_id":  "P0008",
+        "name":  "Skincare Bundle",
+        "category":  "Beauty",
+        "price":  23.44,
+        "stock":  224,
+        "created_at":  "2024-10-27T14:05:19"
+    },
+    {
+        "product_id":  "P0009",
+        "name":  "Yoga Mat",
+        "category":  "Outdoors",
+        "price":  159.78,
+        "stock":  185,
+        "created_at":  "2025-09-11T14:05:19"
+    },
+    {
+        "product_id":  "P0010",
+        "name":  "Camping Lantern",
+        "category":  "Outdoors",
+        "price":  59.87,
+        "stock":  127,
+        "created_at":  "2025-07-04T14:05:19"
+    },
+    {
+        "product_id":  "P0011",
+        "name":  "Hiking Backpack",
+        "category":  "Outdoors",
+        "price":  352.61,
+        "stock":  58,
+        "created_at":  "2025-09-22T14:05:19"
+    },
+    {
+        "product_id":  "P0012",
+        "name":  "Board Game Set",
+        "category":  "Toys",
+        "price":  108.81,
+        "stock":  158,
+        "created_at":  "2025-04-23T14:05:19"
+    },
+    {
+        "product_id":  "P0013",
+        "name":  "STEM Kit",
+        "category":  "Toys",
+        "price":  444.35,
+        "stock":  198,
+        "created_at":  "2025-02-19T14:05:19"
+    },
+    {
+        "product_id":  "P0014",
+        "name":  "Building Blocks",
+        "category":  "Toys",
+        "price":  326,
+        "stock":  90,
+        "created_at":  "2025-04-08T14:05:19"
+    },
+    {
+        "product_id":  "P0015",
+        "name":  "Thriller Novel",
+        "category":  "Books",
+        "price":  445.58,
+        "stock":  172,
+        "created_at":  "2025-11-05T14:05:19"
+    },
+    {
+        "product_id":  "P0016",
+        "name":  "Cookbook",
+        "category":  "Books",
+        "price":  165.25,
+        "stock":  234,
+        "created_at":  "2025-11-04T14:05:19"
+    },
+    {
+        "product_id":  "P0017",
+        "name":  "Wireless Charger",
+        "category":  "Electronics",
+        "price":  110.59,
+        "stock":  84,
+        "created_at":  "2025-10-30T14:05:19"
+    },
+    {
+        "product_id":  "P0018",
+        "name":  "Smart Thermostat",
+        "category":  "Home",
+        "price":  109.01,
+        "stock":  158,
+        "created_at":  "2025-05-30T14:05:19"
+    },
+    {
+        "product_id":  "P0019",
+        "name":  "Noise-canceling Headphones",
+        "category":  "Electronics",
+        "price":  55.77,
+        "stock":  249,
+        "created_at":  "2025-09-27T14:05:19"
+    },
+    {
+        "product_id":  "P0020",
+        "name":  "Desk Organizer",
+        "category":  "Home",
+        "price":  61.15,
+        "stock":  97,
+        "created_at":  "2025-07-08T14:05:19"
+    },
+    {
+        "product_id":  "P0021",
+        "name":  "Water Bottle",
+        "category":  "Outdoors",
+        "price":  341.75,
+        "stock":  211,
+        "created_at":  "2025-11-11T14:05:19"
+    },
+    {
+        "product_id":  "P0022",
+        "name":  "Gaming Mouse",
+        "category":  "Electronics",
+        "price":  33.31,
+        "stock":  214,
+        "created_at":  "2024-11-21T14:05:19"
+    },
+    {
+        "product_id":  "P0023",
+        "name":  "LED Strip Lights",
+        "category":  "Home",
+        "price":  118.56,
+        "stock":  234,
+        "created_at":  "2024-12-11T14:05:19"
+    },
+    {
+        "product_id":  "P0024",
+        "name":  "Portable Speaker",
+        "category":  "Electronics",
+        "price":  136.56,
+        "stock":  148,
+        "created_at":  "2025-03-06T14:05:19"
+    },
+    {
+        "product_id":  "P0025",
+        "name":  "Fitness Tracker",
+        "category":  "Electronics",
+        "price":  287.02,
+        "stock":  68,
+        "created_at":  "2025-07-19T14:05:19"
+    }
+]
